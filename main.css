@@ -46,6 +46,10 @@ h3 {
   letter-spacing: 3.42px;
 }
 
+html {
+  background-color: #000;
+}
+
 /* hr {
   border-top: 1px solid rgba( 255, 255, 255, 0.1 );
   margin: 50px 0;
@@ -207,11 +211,9 @@ a.active-link {
 
 .overlay {
   background-color: var( --overlay );
-  height: 102vh;
-  left: -1vw;
   position: fixed;
-  top: -1vh;
-  width: 102vw;
+  inset: 0;
+  pointer-events: none;
   z-index: -1;
 }
 
